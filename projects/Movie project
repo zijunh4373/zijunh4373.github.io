@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title class="owner-name">Zi Jun Huang</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css" type="text/css">
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <a class="navbar-brand owner-name" href="#"></a>
+
+        <button class="navbar-toggler" type="button"
+            data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav mr-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#" id="github" target="_blank">Github</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html#projects">Projects</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- First Container -->
+
+    <div class="container-fluid bg-1">
+
+        <div class="container">
+
+            <h1 class="margin text-center">Movie Webpage Project</h1>
+
+
+            <!-- Context -->
+
+            <h2>Context</h2>
+
+            <p>
+                For this project, I was required to create a movie webpage
+                using HTML and CSS. I decided to create a fictional movie
+                called "Mueller's Turn," which focuses on the students
+                of HSTAT's Software Engineering Program and their fear
+                of Mueller's revenge after spring break.
+            </p>
+
+
+            <!-- Content -->
+
+            <h2>Content</h2>
+
+            <p>
+                The story takes place during the week after spring break.
+                The students of HSTAT's SEP are scared because they fear
+                Mueller's retaliation. Mueller has spent the entire spring
+                break planning his revenge. Instead of limiting his revenge
+                to one school week, he has the rest of the school year.
+                The movie focuses on the idea that it is finally
+                Mueller's turn for revenge.
+            </p>
+
+
+            <!-- Reflection -->
+
+            <h2>Reflection</h2>
+
+            <p>
+                One of the biggest challenges I faced while creating this
+                project was figuring out how to design the webpage so that
+                it looked good and presentable. I had to consider how the
+                images, text, and other elements would fit together on
+                the page.
+            </p>
+
+            <p>
+                Another challenge was positioning the images correctly.
+                I had to experiment with my CSS to make sure the images
+                were centered and that the webpage looked organized.
+                Through this process, I learned how to use HTML and CSS
+                together to improve the appearance of a webpage.
+            </p>
+
+            <p>
+                If I had more time, I would improve the overall design
+                and add more details to the movie webpage. I would also
+                work on making the layout more organized and visually
+                appealing.
+            </p>
+
+         <img src="./MuellerScreenshot.png"
+         class="img-fluid project-img"
+         alt="Preview of Mueller's Turn website">
+      
+
+            <!-- Preview of the Project -->
+
+            <h2>Preview of the project</h2>
+
+            <a href="https://app.pickcode.io/share/cmw3p2jjn0uycmip9180mb7lz" target="_blank">
+              Preview of Mueller's Turn
+                </a>
+
+
+                <!-- Code of the Project -->
+
+            <h2>Code of the project</h2>
+
+                    <a href="https://app.pickcode.io/project/cmw3p2jjn0uycmip9180mb7lz" target="_blank">
+            View the Code
+                </a>
+
+
+            <!-- Code of the Project -->
+
+          
+
+            <div class="row">
+
+                <div class="col-sm-6">
+
+                    <img src="./Mueller.27.28 AM.png"
+                        class="img-fluid project-img"
+                        alt="Mueller's Turn movie image">
+
+                </div>
+
+                <div class="col-sm-6">
+
+                    <img src="./sep-2022-mueller.png"
+                        class="img-fluid project-img"
+                        alt="Mueller's Turn movie scene">
+
+                </div>
+
+            </div>
+
+
+
+
+    <!-- Footer -->
+
+    <footer class="container-fluid bg-4 text-center">
+
+        <a href="#" target="_blank" id="fork">
+            <img src="../img/fork.png">
+        </a>
+
+        <br>
+
+        <a href="https://hstatsep.github.io" target="_blank">
+            <img src="https://hstatsep.github.io/img/hstatsep-logo-small.png" id="sep">
+        </a>
+
+    </footer>
+
+
+    <!-- Scripts -->
+
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/normalize-whitespace/prism-normalize-whitespace.min.js"></script>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
